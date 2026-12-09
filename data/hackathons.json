@@ -1,13 +1,14 @@
 {
-  "updated_at": "2026-12-08 18:23",
+  "updated_at": "2026-12-09 18:29",
   "counts": {
-    "total": 147,
-    "scraped": 120,
+    "total": 145,
+    "scraped": 118,
     "manual": 8,
     "ranked": 20
   },
   "errors": [
-    "ai-pick: ValueError: 重复活动 ID: aipick-49cf66d7a7"
+    "ai-pick: ValueError: 重复活动 ID: aipick-49cf66d7a7",
+    "saikr: ValueError: time data '0000-00-00' does not match format '%Y-%m-%d'"
   ],
   "source_cache": {
     "ai-pick": [
@@ -592,6 +593,23 @@
         "source": "huodongxing"
       },
       {
+        "id": "hdx-db0249d9be",
+        "name": "上海合伙人招募｜全球人工智能大会GAIC",
+        "org": "",
+        "category": "展会",
+        "city": "上海",
+        "online": false,
+        "venue": "",
+        "start": "2026-12-24",
+        "end": "",
+        "reg_deadline": "",
+        "fee": "",
+        "prize": 0,
+        "prize_text": "",
+        "url": "https://www.huodongxing.com/event/4890840367700",
+        "source": "huodongxing"
+      },
+      {
         "id": "hdx-ec5fd58d38",
         "name": "智启万物——人工智能论坛",
         "org": "",
@@ -633,7 +651,7 @@
         "city": "深圳",
         "online": false,
         "venue": "",
-        "start": "2026-12-19",
+        "start": "2026-12-22",
         "end": "",
         "reg_deadline": "",
         "fee": "",
@@ -660,23 +678,6 @@
         "source": "huodongxing"
       },
       {
-        "id": "hdx-f30b877cde",
-        "name": "GAIC 全球人工智能大会 · AI教育主题论坛（深圳站）",
-        "org": "",
-        "category": "展会",
-        "city": "深圳",
-        "online": false,
-        "venue": "",
-        "start": "2026-12-22",
-        "end": "",
-        "reg_deadline": "",
-        "fee": "",
-        "prize": 0,
-        "prize_text": "",
-        "url": "https://www.huodongxing.com/event/6881238463100",
-        "source": "huodongxing"
-      },
-      {
         "id": "hdx-e70d330fb5",
         "name": "中东人工智能博览会（MAIE）暨2026 XAIR 大会中东分会",
         "org": "",
@@ -691,6 +692,23 @@
         "prize": 0,
         "prize_text": "",
         "url": "https://www.huodongxing.com/event/4879759378200",
+        "source": "huodongxing"
+      },
+      {
+        "id": "hdx-f30b877cde",
+        "name": "GAIC 全球人工智能大会 · AI教育主题论坛（深圳站）",
+        "org": "",
+        "category": "展会",
+        "city": "深圳",
+        "online": false,
+        "venue": "",
+        "start": "2026-12-22",
+        "end": "",
+        "reg_deadline": "",
+        "fee": "",
+        "prize": 0,
+        "prize_text": "",
+        "url": "https://www.huodongxing.com/event/6881238463100",
         "source": "huodongxing"
       },
       {
@@ -762,57 +780,6 @@
         "source": "huodongxing"
       },
       {
-        "id": "hdx-5027bc5c53",
-        "name": "AI人工智能科创项目线上路演",
-        "org": "",
-        "category": "会议",
-        "city": "线上活动",
-        "online": true,
-        "venue": "",
-        "start": "2026-12-08",
-        "end": "",
-        "reg_deadline": "",
-        "fee": "",
-        "prize": 0,
-        "prize_text": "",
-        "url": "https://www.huodongxing.com/event/3889010684600",
-        "source": "huodongxing"
-      },
-      {
-        "id": "hdx-4889dacd35",
-        "name": "2026人工智能专场投融资对接会",
-        "org": "",
-        "category": "会议",
-        "city": "广州",
-        "online": false,
-        "venue": "",
-        "start": "2026-12-10",
-        "end": "",
-        "reg_deadline": "",
-        "fee": "",
-        "prize": 0,
-        "prize_text": "",
-        "url": "https://www.huodongxing.com/event/5889696295600",
-        "source": "huodongxing"
-      },
-      {
-        "id": "hdx-5b7affc1d1",
-        "name": "GAIC全球人工智能大会 • 深圳站",
-        "org": "",
-        "category": "展会",
-        "city": "深圳",
-        "online": false,
-        "venue": "",
-        "start": "2026-12-22",
-        "end": "",
-        "reg_deadline": "",
-        "fee": "",
-        "prize": 0,
-        "prize_text": "",
-        "url": "https://www.huodongxing.com/event/2887149456400",
-        "source": "huodongxing"
-      },
-      {
         "id": "hdx-d53327de0f",
         "name": "人工智能训练师证书学习专题",
         "org": "",
@@ -847,20 +814,37 @@
         "source": "huodongxing"
       },
       {
-        "id": "hdx-cbe1dcbb6e",
-        "name": "人工智能商业战略构建・法国雷恩商学院高级商业人工智能硕士课程",
+        "id": "hdx-4889dacd35",
+        "name": "2026人工智能专场投融资对接会",
         "org": "",
         "category": "会议",
-        "city": "上海",
+        "city": "广州",
         "online": false,
         "venue": "",
-        "start": "2026-12-19",
+        "start": "2026-12-10",
         "end": "",
         "reg_deadline": "",
         "fee": "",
         "prize": 0,
         "prize_text": "",
-        "url": "https://www.huodongxing.com/event/9890601135100",
+        "url": "https://www.huodongxing.com/event/5889696295600",
+        "source": "huodongxing"
+      },
+      {
+        "id": "hdx-5b7affc1d1",
+        "name": "GAIC全球人工智能大会 • 深圳站",
+        "org": "",
+        "category": "展会",
+        "city": "深圳",
+        "online": false,
+        "venue": "",
+        "start": "2026-12-22",
+        "end": "",
+        "reg_deadline": "",
+        "fee": "",
+        "prize": 0,
+        "prize_text": "",
+        "url": "https://www.huodongxing.com/event/2887149456400",
         "source": "huodongxing"
       },
       {
@@ -1051,6 +1035,23 @@
         "source": "huodongxing"
       },
       {
+        "id": "hdx-be0364154a",
+        "name": "“两周一链”——第12期大湾区机器人全产业链供需对接：具身智能数据质量与交付——验收、返工与定价",
+        "org": "",
+        "category": "会议",
+        "city": "深圳",
+        "online": false,
+        "venue": "",
+        "start": "2026-12-11",
+        "end": "",
+        "reg_deadline": "",
+        "fee": "",
+        "prize": 0,
+        "prize_text": "",
+        "url": "https://www.huodongxing.com/event/8890885802011",
+        "source": "huodongxing"
+      },
+      {
         "id": "hdx-f9f8ed1b00",
         "name": "【下午场-机器人/AIoT终端】AIZQ2026第二届粤港澳大湾区AI硬件千人嘉年华",
         "org": "",
@@ -1082,23 +1083,6 @@
         "prize": 0,
         "prize_text": "",
         "url": "https://www.huodongxing.com/event/5879941011000",
-        "source": "huodongxing"
-      },
-      {
-        "id": "hdx-e6b9b19dbf",
-        "name": "DITExpo 2026北京数字基础设施科技展 | AI · 具身智能 · 机器人 · 算力",
-        "org": "",
-        "category": "会议",
-        "city": "北京",
-        "online": false,
-        "venue": "",
-        "start": "2026-12-10",
-        "end": "",
-        "reg_deadline": "",
-        "fee": "",
-        "prize": 0,
-        "prize_text": "",
-        "url": "https://www.huodongxing.com/event/1885088697600",
         "source": "huodongxing"
       },
       {
@@ -1425,28 +1409,11 @@
         "source": "huodongxing"
       },
       {
-        "id": "hdx-3c21a91735",
-        "name": "广西企业家创新沙龙《科技成果转化的中国答案100个科技成果转化实战案例》科学家聚会",
+        "id": "hdx-8ce79b41e8",
+        "name": "辽宁企业家创新沙龙《科技成果转化的中国答案100个科技成果转化实战案例》科学家聚会",
         "org": "",
         "category": "会议",
-        "city": "广西南宁",
-        "online": false,
-        "venue": "",
-        "start": "2026-12-26",
-        "end": "",
-        "reg_deadline": "",
-        "fee": "",
-        "prize": 0,
-        "prize_text": "",
-        "url": "https://www.huodongxing.com/event/1862651613800",
-        "source": "huodongxing"
-      },
-      {
-        "id": "hdx-832eb162af",
-        "name": "苏州企业家创新沙龙《科技成果转化的中国答案100个科技成果转化实战案例》科学家聚会",
-        "org": "",
-        "category": "会议",
-        "city": "苏州",
+        "city": "沈阳",
         "online": false,
         "venue": "",
         "start": "2026-12-27",
@@ -1455,7 +1422,24 @@
         "fee": "",
         "prize": 0,
         "prize_text": "",
-        "url": "https://www.huodongxing.com/event/7862372995411",
+        "url": "https://www.huodongxing.com/event/4868253245100",
+        "source": "huodongxing"
+      },
+      {
+        "id": "hdx-b7e73dbf88",
+        "name": "合肥企业家创新沙龙《科技成果转化的中国答案100个科技成果转化实战案例》科学家聚会",
+        "org": "",
+        "category": "会议",
+        "city": "合肥",
+        "online": false,
+        "venue": "",
+        "start": "2026-12-27",
+        "end": "",
+        "reg_deadline": "",
+        "fee": "",
+        "prize": 0,
+        "prize_text": "",
+        "url": "https://www.huodongxing.com/event/7862632867400",
         "source": "huodongxing"
       },
       {
@@ -2066,37 +2050,37 @@
     "ai-pick": {
       "status": "cached",
       "last_success_at": "2026-12-03 04:50",
-      "attempted_at": "2026-12-08 18:23",
-      "count": 30
+      "attempted_at": "2026-12-09 18:28",
+      "count": 29
     },
     "huodongxing": {
       "status": "ok",
-      "last_success_at": "2026-12-08 18:23",
-      "attempted_at": "2026-12-08 18:23",
-      "count": 60
+      "last_success_at": "2026-12-09 18:29",
+      "attempted_at": "2026-12-09 18:28",
+      "count": 59
     },
     "modelscope": {
       "status": "ok",
-      "last_success_at": "2026-12-08 18:23",
-      "attempted_at": "2026-12-08 18:23",
+      "last_success_at": "2026-12-09 18:29",
+      "attempted_at": "2026-12-09 18:28",
       "count": 10
     },
     "segmentfault": {
       "status": "ok",
-      "last_success_at": "2026-12-08 18:23",
-      "attempted_at": "2026-12-08 18:23",
+      "last_success_at": "2026-12-09 18:29",
+      "attempted_at": "2026-12-09 18:28",
       "count": 3
     },
     "saikr": {
-      "status": "ok",
+      "status": "cached",
       "last_success_at": "2026-12-08 18:23",
-      "attempted_at": "2026-12-08 18:23",
+      "attempted_at": "2026-12-09 18:28",
       "count": 17
     },
     "rosedu": {
       "status": "ok",
-      "last_success_at": "2026-12-08 18:23",
-      "attempted_at": "2026-12-08 18:23",
+      "last_success_at": "2026-12-09 18:29",
+      "attempted_at": "2026-12-09 18:28",
       "count": 0
     }
   },
@@ -2222,23 +2206,6 @@
       "prize": 0,
       "prize_text": "奖品未公开；用OpenAI Codex优化Mac Metal kernels提交到HF排行榜",
       "url": "https://huggingface.co/spaces/humanitys-last-hackathon/signup",
-      "source": "ai-pick"
-    },
-    {
-      "id": "aipick-029c77f771",
-      "name": "ETHGlobal Mumbai 2026 — AI+Web3 Hackathon $125K+ Prizes",
-      "org": "ETHGlobal",
-      "category": "黑客松",
-      "city": "全球",
-      "online": true,
-      "venue": "",
-      "start": "2026-06-29",
-      "end": "2026-11-08",
-      "reg_deadline": "2026-11-09",
-      "fee": "",
-      "prize": 0,
-      "prize_text": "Expected $125K+ total prizes (based on ETHGlobal event patterns), cash + credits",
-      "url": "https://ethglobal.com/events/mumbai2026",
       "source": "ai-pick"
     },
     {
@@ -2925,23 +2892,6 @@
       "source": "ai-pick"
     },
     {
-      "id": "hdx-5027bc5c53",
-      "name": "AI人工智能科创项目线上路演",
-      "org": "",
-      "category": "会议",
-      "city": "线上活动",
-      "online": true,
-      "venue": "",
-      "start": "2026-12-08",
-      "end": "",
-      "reg_deadline": "",
-      "fee": "",
-      "prize": 0,
-      "prize_text": "",
-      "url": "https://www.huodongxing.com/event/3889010684600",
-      "source": "huodongxing"
-    },
-    {
       "id": "hdx-b3dc2f69f2",
       "name": "GEIA具身智能创新周暨 RebuildZxGEIA黑客松|游客报名",
       "org": "",
@@ -3044,23 +2994,6 @@
       "source": "huodongxing"
     },
     {
-      "id": "hdx-e6b9b19dbf",
-      "name": "DITExpo 2026北京数字基础设施科技展 | AI · 具身智能 · 机器人 · 算力",
-      "org": "",
-      "category": "会议",
-      "city": "北京",
-      "online": false,
-      "venue": "",
-      "start": "2026-12-10",
-      "end": "",
-      "reg_deadline": "",
-      "fee": "",
-      "prize": 0,
-      "prize_text": "",
-      "url": "https://www.huodongxing.com/event/1885088697600",
-      "source": "huodongxing"
-    },
-    {
       "id": "hdx-7f0aedb714",
       "name": "科技美学 品牌营销私董会",
       "org": "",
@@ -3110,6 +3043,23 @@
       "prize_text": "",
       "url": "https://m.saikr.com/vse/62254",
       "source": "saikr"
+    },
+    {
+      "id": "hdx-be0364154a",
+      "name": "“两周一链”——第12期大湾区机器人全产业链供需对接：具身智能数据质量与交付——验收、返工与定价",
+      "org": "",
+      "category": "会议",
+      "city": "深圳",
+      "online": false,
+      "venue": "",
+      "start": "2026-12-11",
+      "end": "",
+      "reg_deadline": "",
+      "fee": "",
+      "prize": 0,
+      "prize_text": "",
+      "url": "https://www.huodongxing.com/event/8890885802011",
+      "source": "huodongxing"
     },
     {
       "id": "hdx-946234a8c2",
@@ -3418,23 +3368,6 @@
       "source": "huodongxing"
     },
     {
-      "id": "hdx-5b8f723b10",
-      "name": "GAIC 全球人工智能大会・深圳",
-      "org": "",
-      "category": "展会",
-      "city": "深圳",
-      "online": false,
-      "venue": "",
-      "start": "2026-12-19",
-      "end": "",
-      "reg_deadline": "",
-      "fee": "",
-      "prize": 0,
-      "prize_text": "",
-      "url": "https://www.huodongxing.com/event/6877887036000",
-      "source": "huodongxing"
-    },
-    {
       "id": "hdx-452afb2776",
       "name": "GAIC 全球人工智能大会・AI 出海主题论坛（深圳站）",
       "org": "",
@@ -3449,23 +3382,6 @@
       "prize": 0,
       "prize_text": "",
       "url": "https://www.huodongxing.com/event/6883671671000",
-      "source": "huodongxing"
-    },
-    {
-      "id": "hdx-cbe1dcbb6e",
-      "name": "人工智能商业战略构建・法国雷恩商学院高级商业人工智能硕士课程",
-      "org": "",
-      "category": "会议",
-      "city": "上海",
-      "online": false,
-      "venue": "",
-      "start": "2026-12-19",
-      "end": "",
-      "reg_deadline": "",
-      "fee": "",
-      "prize": 0,
-      "prize_text": "",
-      "url": "https://www.huodongxing.com/event/9890601135100",
       "source": "huodongxing"
     },
     {
@@ -3673,6 +3589,23 @@
       "source": "huodongxing"
     },
     {
+      "id": "hdx-5b8f723b10",
+      "name": "GAIC 全球人工智能大会・深圳",
+      "org": "",
+      "category": "展会",
+      "city": "深圳",
+      "online": false,
+      "venue": "",
+      "start": "2026-12-22",
+      "end": "",
+      "reg_deadline": "",
+      "fee": "",
+      "prize": 0,
+      "prize_text": "",
+      "url": "https://www.huodongxing.com/event/6877887036000",
+      "source": "huodongxing"
+    },
+    {
       "id": "hdx-f30b877cde",
       "name": "GAIC 全球人工智能大会 · AI教育主题论坛（深圳站）",
       "org": "",
@@ -3721,6 +3654,23 @@
       "prize": 0,
       "prize_text": "",
       "url": "https://www.huodongxing.com/event/5886535639811",
+      "source": "huodongxing"
+    },
+    {
+      "id": "hdx-db0249d9be",
+      "name": "上海合伙人招募｜全球人工智能大会GAIC",
+      "org": "",
+      "category": "展会",
+      "city": "上海",
+      "online": false,
+      "venue": "",
+      "start": "2026-12-24",
+      "end": "",
+      "reg_deadline": "",
+      "fee": "",
+      "prize": 0,
+      "prize_text": "",
+      "url": "https://www.huodongxing.com/event/4890840367700",
       "source": "huodongxing"
     },
     {
@@ -3789,23 +3739,6 @@
       "prize": 0,
       "prize_text": "",
       "url": "https://www.huodongxing.com/event/4886534551211",
-      "source": "huodongxing"
-    },
-    {
-      "id": "hdx-3c21a91735",
-      "name": "广西企业家创新沙龙《科技成果转化的中国答案100个科技成果转化实战案例》科学家聚会",
-      "org": "",
-      "category": "会议",
-      "city": "广西南宁",
-      "online": false,
-      "venue": "",
-      "start": "2026-12-26",
-      "end": "",
-      "reg_deadline": "",
-      "fee": "",
-      "prize": 0,
-      "prize_text": "",
-      "url": "https://www.huodongxing.com/event/1862651613800",
       "source": "huodongxing"
     },
     {
@@ -3928,11 +3861,11 @@
       "source": "huodongxing"
     },
     {
-      "id": "hdx-832eb162af",
-      "name": "苏州企业家创新沙龙《科技成果转化的中国答案100个科技成果转化实战案例》科学家聚会",
+      "id": "hdx-8ce79b41e8",
+      "name": "辽宁企业家创新沙龙《科技成果转化的中国答案100个科技成果转化实战案例》科学家聚会",
       "org": "",
       "category": "会议",
-      "city": "苏州",
+      "city": "沈阳",
       "online": false,
       "venue": "",
       "start": "2026-12-27",
@@ -3941,7 +3874,24 @@
       "fee": "",
       "prize": 0,
       "prize_text": "",
-      "url": "https://www.huodongxing.com/event/7862372995411",
+      "url": "https://www.huodongxing.com/event/4868253245100",
+      "source": "huodongxing"
+    },
+    {
+      "id": "hdx-b7e73dbf88",
+      "name": "合肥企业家创新沙龙《科技成果转化的中国答案100个科技成果转化实战案例》科学家聚会",
+      "org": "",
+      "category": "会议",
+      "city": "合肥",
+      "online": false,
+      "venue": "",
+      "start": "2026-12-27",
+      "end": "",
+      "reg_deadline": "",
+      "fee": "",
+      "prize": 0,
+      "prize_text": "",
+      "url": "https://www.huodongxing.com/event/7862632867400",
       "source": "huodongxing"
     },
     {
