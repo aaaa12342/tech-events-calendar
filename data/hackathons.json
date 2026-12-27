@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-26 13:11",
+  "updated_at": "2026-12-27 12:58",
   "counts": {
-    "total": 117,
-    "scraped": 90,
+    "total": 115,
+    "scraped": 88,
     "manual": 8,
     "ranked": 20
   },
@@ -694,40 +694,6 @@
         "source": "huodongxing"
       },
       {
-        "id": "hdx-40e3a4ff18",
-        "name": "医防融合与医学人工智能未来创新会议",
-        "org": "",
-        "category": "会议",
-        "city": "深圳",
-        "online": false,
-        "venue": "",
-        "start": "2026-12-26",
-        "end": "",
-        "reg_deadline": "",
-        "fee": "",
-        "prize": 0,
-        "prize_text": "",
-        "url": "https://www.huodongxing.com/event/2890935268300",
-        "source": "huodongxing"
-      },
-      {
-        "id": "hdx-4fdc656bf9",
-        "name": "「爬塔+自走棋」独立游戏创作者交流会｜AI开发、产品商业化与创作者合作对接",
-        "org": "",
-        "category": "会议",
-        "city": "上海",
-        "online": false,
-        "venue": "",
-        "start": "2026-12-26",
-        "end": "",
-        "reg_deadline": "",
-        "fee": "",
-        "prize": 0,
-        "prize_text": "",
-        "url": "https://www.huodongxing.com/event/8892776923700",
-        "source": "huodongxing"
-      },
-      {
         "id": "hdx-c7df2789c7",
         "name": "BCI DevLink脑机接口国际开发者大会暨竞技赛",
         "org": "",
@@ -830,23 +796,6 @@
         "source": "huodongxing"
       },
       {
-        "id": "hdx-53c6753c3d",
-        "name": "《机器人技术趋势研判与创新方案探索AI应用培训》",
-        "org": "",
-        "category": "会议",
-        "city": "线上活动",
-        "online": true,
-        "venue": "",
-        "start": "2026-12-10",
-        "end": "",
-        "reg_deadline": "",
-        "fee": "",
-        "prize": 0,
-        "prize_text": "",
-        "url": "https://www.huodongxing.com/event/4891027264500",
-        "source": "huodongxing"
-      },
-      {
         "id": "hdx-0a3c0b3286",
         "name": "机器人行业 AI 应用实战课｜用 WorkBuddy 做报表、查专利、看懂技术路线",
         "org": "",
@@ -861,6 +810,23 @@
         "prize": 0,
         "prize_text": "",
         "url": "https://www.huodongxing.com/event/3890997466122",
+        "source": "huodongxing"
+      },
+      {
+        "id": "hdx-53c6753c3d",
+        "name": "《机器人技术趋势研判与创新方案探索AI应用培训》",
+        "org": "",
+        "category": "会议",
+        "city": "线上活动",
+        "online": true,
+        "venue": "",
+        "start": "2026-12-10",
+        "end": "",
+        "reg_deadline": "",
+        "fee": "",
+        "prize": 0,
+        "prize_text": "",
+        "url": "https://www.huodongxing.com/event/4891027264500",
         "source": "huodongxing"
       },
       {
@@ -881,6 +847,40 @@
         "source": "huodongxing"
       },
       {
+        "id": "hdx-15fda02074",
+        "name": "成都企业家创新沙龙《科技成果转化的中国答案100个科技成果转化实战案例》科学家聚会",
+        "org": "",
+        "category": "会议",
+        "city": "成都",
+        "online": false,
+        "venue": "",
+        "start": "2026-12-27",
+        "end": "",
+        "reg_deadline": "",
+        "fee": "",
+        "prize": 0,
+        "prize_text": "",
+        "url": "https://www.huodongxing.com/event/1862629315811",
+        "source": "huodongxing"
+      },
+      {
+        "id": "hdx-3dd2d0c2d2",
+        "name": "科学家聚会《科技成果转化的中国答案100个科技成果转化实战案例》企业家创新沙龙",
+        "org": "",
+        "category": "会议",
+        "city": "线上活动",
+        "online": true,
+        "venue": "",
+        "start": "2026-12-31",
+        "end": "",
+        "reg_deadline": "",
+        "fee": "",
+        "prize": 0,
+        "prize_text": "",
+        "url": "https://www.huodongxing.com/event/7864078641911",
+        "source": "huodongxing"
+      },
+      {
         "id": "hdx-653ae8c49a",
         "name": "宁波企业家创新沙龙《科技成果转化的中国答案100个科技成果转化实战案例》科学家聚会",
         "org": "",
@@ -895,40 +895,6 @@
         "prize": 0,
         "prize_text": "",
         "url": "https://www.huodongxing.com/event/8862374860800",
-        "source": "huodongxing"
-      },
-      {
-        "id": "hdx-a3870b149e",
-        "name": "新疆企业家创新沙龙《科技成果转化的中国答案100个科技成果转化实战案例》科学家聚会",
-        "org": "",
-        "category": "会议",
-        "city": "乌鲁木齐",
-        "online": false,
-        "venue": "",
-        "start": "2026-12-26",
-        "end": "",
-        "reg_deadline": "",
-        "fee": "",
-        "prize": 0,
-        "prize_text": "",
-        "url": "https://www.huodongxing.com/event/3866585839000",
-        "source": "huodongxing"
-      },
-      {
-        "id": "hdx-b787db2354",
-        "name": "佛山企业家创新沙龙《科技成果转化的中国答案100个科技成果转化实战案例》科学家聚会",
-        "org": "",
-        "category": "会议",
-        "city": "佛山",
-        "online": false,
-        "venue": "",
-        "start": "2026-12-26",
-        "end": "",
-        "reg_deadline": "",
-        "fee": "",
-        "prize": 0,
-        "prize_text": "",
-        "url": "https://www.huodongxing.com/event/5886534515611",
         "source": "huodongxing"
       },
       {
@@ -1014,40 +980,6 @@
         "prize": 0,
         "prize_text": "",
         "url": "https://www.huodongxing.com/event/8862628312211",
-        "source": "huodongxing"
-      },
-      {
-        "id": "hdx-15fda02074",
-        "name": "成都企业家创新沙龙《科技成果转化的中国答案100个科技成果转化实战案例》科学家聚会",
-        "org": "",
-        "category": "会议",
-        "city": "成都",
-        "online": false,
-        "venue": "",
-        "start": "2026-12-27",
-        "end": "",
-        "reg_deadline": "",
-        "fee": "",
-        "prize": 0,
-        "prize_text": "",
-        "url": "https://www.huodongxing.com/event/1862629315811",
-        "source": "huodongxing"
-      },
-      {
-        "id": "hdx-3dd2d0c2d2",
-        "name": "科学家聚会《科技成果转化的中国答案100个科技成果转化实战案例》企业家创新沙龙",
-        "org": "",
-        "category": "会议",
-        "city": "线上活动",
-        "online": true,
-        "venue": "",
-        "start": "2026-12-31",
-        "end": "",
-        "reg_deadline": "",
-        "fee": "",
-        "prize": 0,
-        "prize_text": "",
-        "url": "https://www.huodongxing.com/event/7864078641911",
         "source": "huodongxing"
       },
       {
@@ -1423,28 +1355,11 @@
         "venue": "",
         "start": "2026-12-26",
         "end": "2026-12-26",
-        "reg_deadline": "2026-12-26",
+        "reg_deadline": "2027-01-23",
         "fee": "",
         "prize": 0,
         "prize_text": "",
         "url": "https://m.saikr.com/vse/59954",
-        "source": "saikr"
-      },
-      {
-        "id": "saikr-857bb80a6e",
-        "name": "高校大学生智能创新与计算机技能应用挑战赛——\"智创未来\"系列赛道",
-        "org": "",
-        "category": "竞赛",
-        "city": "线上",
-        "online": true,
-        "venue": "",
-        "start": "2026-12-25",
-        "end": "2026-12-26",
-        "reg_deadline": "2026-12-26",
-        "fee": "",
-        "prize": 0,
-        "prize_text": "",
-        "url": "https://m.saikr.com/vse/ZCWL2026",
         "source": "saikr"
       },
       {
@@ -1582,6 +1497,57 @@
         "prize_text": "",
         "url": "https://m.saikr.com/vse/26KJ",
         "source": "saikr"
+      },
+      {
+        "id": "saikr-d45728066e",
+        "name": "GLOBAL ECHO AI大学生国际传播英语能力大赛",
+        "org": "",
+        "category": "竞赛",
+        "city": "线上",
+        "online": true,
+        "venue": "",
+        "start": "2027-01-10",
+        "end": "2027-01-10",
+        "reg_deadline": "2027-01-10",
+        "fee": "",
+        "prize": 0,
+        "prize_text": "",
+        "url": "https://m.saikr.com/vse/GLOBAL2026",
+        "source": "saikr"
+      },
+      {
+        "id": "saikr-511df9a8ef",
+        "name": "【即将截止】高校大学生智能创新与计算机技能应用挑战赛——新媒体技能赛道",
+        "org": "",
+        "category": "竞赛",
+        "city": "线上",
+        "online": true,
+        "venue": "",
+        "start": "2026-12-29",
+        "end": "2027-01-10",
+        "reg_deadline": "2027-01-10",
+        "fee": "",
+        "prize": 0,
+        "prize_text": "",
+        "url": "https://m.saikr.com/vse/NOM2026ZNCX",
+        "source": "saikr"
+      },
+      {
+        "id": "saikr-05dd7498c5",
+        "name": "2026年GLOBAL ECHO AI大学生国际营销知识大赛",
+        "org": "",
+        "category": "竞赛",
+        "city": "线上",
+        "online": true,
+        "venue": "",
+        "start": "2027-01-16",
+        "end": "2027-01-16",
+        "reg_deadline": "2027-01-15",
+        "fee": "",
+        "prize": 0,
+        "prize_text": "",
+        "url": "https://m.saikr.com/vse/GJYX26",
+        "source": "saikr"
       }
     ],
     "rosedu": []
@@ -1590,37 +1556,37 @@
     "ai-pick": {
       "status": "cached",
       "last_success_at": "2026-12-03 04:50",
-      "attempted_at": "2026-12-26 13:11",
+      "attempted_at": "2026-12-27 12:57",
       "count": 28
     },
     "huodongxing": {
       "status": "ok",
-      "last_success_at": "2026-12-26 13:11",
-      "attempted_at": "2026-12-26 13:11",
-      "count": 36
+      "last_success_at": "2026-12-27 12:57",
+      "attempted_at": "2026-12-27 12:57",
+      "count": 32
     },
     "modelscope": {
       "status": "ok",
-      "last_success_at": "2026-12-26 13:11",
-      "attempted_at": "2026-12-26 13:11",
+      "last_success_at": "2026-12-27 12:57",
+      "attempted_at": "2026-12-27 12:57",
       "count": 10
     },
     "segmentfault": {
       "status": "ok",
-      "last_success_at": "2026-12-26 13:11",
-      "attempted_at": "2026-12-26 13:11",
+      "last_success_at": "2026-12-27 12:57",
+      "attempted_at": "2026-12-27 12:57",
       "count": 3
     },
     "saikr": {
       "status": "ok",
-      "last_success_at": "2026-12-26 13:11",
-      "attempted_at": "2026-12-26 13:11",
-      "count": 13
+      "last_success_at": "2026-12-27 12:58",
+      "attempted_at": "2026-12-27 12:57",
+      "count": 15
     },
     "rosedu": {
       "status": "ok",
-      "last_success_at": "2026-12-26 13:11",
-      "attempted_at": "2026-12-26 13:11",
+      "last_success_at": "2026-12-27 12:58",
+      "attempted_at": "2026-12-27 12:57",
       "count": 0
     }
   },
@@ -2398,23 +2364,6 @@
       "source": "huodongxing"
     },
     {
-      "id": "hdx-53c6753c3d",
-      "name": "《机器人技术趋势研判与创新方案探索AI应用培训》",
-      "org": "",
-      "category": "会议",
-      "city": "线上活动",
-      "online": true,
-      "venue": "",
-      "start": "2026-12-10",
-      "end": "",
-      "reg_deadline": "",
-      "fee": "",
-      "prize": 0,
-      "prize_text": "",
-      "url": "https://www.huodongxing.com/event/4891027264500",
-      "source": "huodongxing"
-    },
-    {
       "id": "hdx-0a3c0b3286",
       "name": "机器人行业 AI 应用实战课｜用 WorkBuddy 做报表、查专利、看懂技术路线",
       "org": "",
@@ -2429,6 +2378,23 @@
       "prize": 0,
       "prize_text": "",
       "url": "https://www.huodongxing.com/event/3890997466122",
+      "source": "huodongxing"
+    },
+    {
+      "id": "hdx-53c6753c3d",
+      "name": "《机器人技术趋势研判与创新方案探索AI应用培训》",
+      "org": "",
+      "category": "会议",
+      "city": "线上活动",
+      "online": true,
+      "venue": "",
+      "start": "2026-12-10",
+      "end": "",
+      "reg_deadline": "",
+      "fee": "",
+      "prize": 0,
+      "prize_text": "",
+      "url": "https://www.huodongxing.com/event/4891027264500",
       "source": "huodongxing"
     },
     {
@@ -2568,23 +2534,6 @@
       "source": "huodongxing"
     },
     {
-      "id": "saikr-857bb80a6e",
-      "name": "高校大学生智能创新与计算机技能应用挑战赛——\"智创未来\"系列赛道",
-      "org": "",
-      "category": "竞赛",
-      "city": "线上",
-      "online": true,
-      "venue": "",
-      "start": "2026-12-25",
-      "end": "2026-12-26",
-      "reg_deadline": "2026-12-26",
-      "fee": "",
-      "prize": 0,
-      "prize_text": "",
-      "url": "https://m.saikr.com/vse/ZCWL2026",
-      "source": "saikr"
-    },
-    {
       "id": "aipick-7dbfe0985b",
       "name": "稀土掘金 X-Lab 年度大会",
       "org": "掘金",
@@ -2616,74 +2565,6 @@
       "prize": 0,
       "prize_text": "",
       "url": "https://www.huodongxing.com/event/2880642408800",
-      "source": "huodongxing"
-    },
-    {
-      "id": "hdx-40e3a4ff18",
-      "name": "医防融合与医学人工智能未来创新会议",
-      "org": "",
-      "category": "会议",
-      "city": "深圳",
-      "online": false,
-      "venue": "",
-      "start": "2026-12-26",
-      "end": "",
-      "reg_deadline": "",
-      "fee": "",
-      "prize": 0,
-      "prize_text": "",
-      "url": "https://www.huodongxing.com/event/2890935268300",
-      "source": "huodongxing"
-    },
-    {
-      "id": "hdx-4fdc656bf9",
-      "name": "「爬塔+自走棋」独立游戏创作者交流会｜AI开发、产品商业化与创作者合作对接",
-      "org": "",
-      "category": "会议",
-      "city": "上海",
-      "online": false,
-      "venue": "",
-      "start": "2026-12-26",
-      "end": "",
-      "reg_deadline": "",
-      "fee": "",
-      "prize": 0,
-      "prize_text": "",
-      "url": "https://www.huodongxing.com/event/8892776923700",
-      "source": "huodongxing"
-    },
-    {
-      "id": "hdx-a3870b149e",
-      "name": "新疆企业家创新沙龙《科技成果转化的中国答案100个科技成果转化实战案例》科学家聚会",
-      "org": "",
-      "category": "会议",
-      "city": "乌鲁木齐",
-      "online": false,
-      "venue": "",
-      "start": "2026-12-26",
-      "end": "",
-      "reg_deadline": "",
-      "fee": "",
-      "prize": 0,
-      "prize_text": "",
-      "url": "https://www.huodongxing.com/event/3866585839000",
-      "source": "huodongxing"
-    },
-    {
-      "id": "hdx-b787db2354",
-      "name": "佛山企业家创新沙龙《科技成果转化的中国答案100个科技成果转化实战案例》科学家聚会",
-      "org": "",
-      "category": "会议",
-      "city": "佛山",
-      "online": false,
-      "venue": "",
-      "start": "2026-12-26",
-      "end": "",
-      "reg_deadline": "",
-      "fee": "",
-      "prize": 0,
-      "prize_text": "",
-      "url": "https://www.huodongxing.com/event/5886534515611",
       "source": "huodongxing"
     },
     {
@@ -2730,7 +2611,7 @@
       "venue": "",
       "start": "2026-12-26",
       "end": "2026-12-26",
-      "reg_deadline": "2026-12-26",
+      "reg_deadline": "2027-01-23",
       "fee": "",
       "prize": 0,
       "prize_text": "",
@@ -2769,6 +2650,23 @@
       "prize": 0,
       "prize_text": "",
       "url": "https://www.huodongxing.com/event/4891932876500",
+      "source": "huodongxing"
+    },
+    {
+      "id": "hdx-15fda02074",
+      "name": "成都企业家创新沙龙《科技成果转化的中国答案100个科技成果转化实战案例》科学家聚会",
+      "org": "",
+      "category": "会议",
+      "city": "成都",
+      "online": false,
+      "venue": "",
+      "start": "2026-12-27",
+      "end": "",
+      "reg_deadline": "",
+      "fee": "",
+      "prize": 0,
+      "prize_text": "",
+      "url": "https://www.huodongxing.com/event/1862629315811",
       "source": "huodongxing"
     },
     {
@@ -2837,23 +2735,6 @@
       "prize": 0,
       "prize_text": "",
       "url": "https://www.huodongxing.com/event/8862628312211",
-      "source": "huodongxing"
-    },
-    {
-      "id": "hdx-15fda02074",
-      "name": "成都企业家创新沙龙《科技成果转化的中国答案100个科技成果转化实战案例》科学家聚会",
-      "org": "",
-      "category": "会议",
-      "city": "成都",
-      "online": false,
-      "venue": "",
-      "start": "2026-12-27",
-      "end": "",
-      "reg_deadline": "",
-      "fee": "",
-      "prize": 0,
-      "prize_text": "",
-      "url": "https://www.huodongxing.com/event/1862629315811",
       "source": "huodongxing"
     },
     {
@@ -2976,6 +2857,23 @@
       "source": "huodongxing"
     },
     {
+      "id": "saikr-511df9a8ef",
+      "name": "【即将截止】高校大学生智能创新与计算机技能应用挑战赛——新媒体技能赛道",
+      "org": "",
+      "category": "竞赛",
+      "city": "线上",
+      "online": true,
+      "venue": "",
+      "start": "2026-12-29",
+      "end": "2027-01-10",
+      "reg_deadline": "2027-01-10",
+      "fee": "",
+      "prize": 0,
+      "prize_text": "",
+      "url": "https://m.saikr.com/vse/NOM2026ZNCX",
+      "source": "saikr"
+    },
+    {
       "id": "hdx-db0249d9be",
       "name": "上海合伙人招募｜全球人工智能大会GAIC",
       "org": "",
@@ -3010,7 +2908,7 @@
       "source": "huodongxing"
     },
     {
-      "id": "hdx-5e8c265d63",
+      "id": "hdx-3dd2d0c2d2",
       "name": "科学家聚会《科技成果转化的中国答案100个科技成果转化实战案例》企业家创新沙龙",
       "org": "",
       "category": "会议",
@@ -3023,7 +2921,7 @@
       "fee": "",
       "prize": 0,
       "prize_text": "",
-      "url": "https://www.huodongxing.com/event/3864078426522",
+      "url": "https://www.huodongxing.com/event/7864078641911",
       "source": "huodongxing"
     },
     {
@@ -3078,6 +2976,23 @@
       "source": "saikr"
     },
     {
+      "id": "saikr-d45728066e",
+      "name": "GLOBAL ECHO AI大学生国际传播英语能力大赛",
+      "org": "",
+      "category": "竞赛",
+      "city": "线上",
+      "online": true,
+      "venue": "",
+      "start": "2027-01-10",
+      "end": "2027-01-10",
+      "reg_deadline": "2027-01-10",
+      "fee": "",
+      "prize": 0,
+      "prize_text": "",
+      "url": "https://m.saikr.com/vse/GLOBAL2026",
+      "source": "saikr"
+    },
+    {
       "id": "aipick-49cf66d7a7",
       "name": "Global NEXT 2027｜来深圳，遇见Builders",
       "org": "Linkloud",
@@ -3093,6 +3008,23 @@
       "prize_text": "",
       "url": "https://www.huodongxing.com/event/5886959655600?qd=WaytoAGI",
       "source": "ai-pick"
+    },
+    {
+      "id": "saikr-05dd7498c5",
+      "name": "2026年GLOBAL ECHO AI大学生国际营销知识大赛",
+      "org": "",
+      "category": "竞赛",
+      "city": "线上",
+      "online": true,
+      "venue": "",
+      "start": "2027-01-16",
+      "end": "2027-01-16",
+      "reg_deadline": "2027-01-15",
+      "fee": "",
+      "prize": 0,
+      "prize_text": "",
+      "url": "https://m.saikr.com/vse/GJYX26",
+      "source": "saikr"
     },
     {
       "id": "sf-1160000048403815",
