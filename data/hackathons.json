@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-28 13:28",
+  "updated_at": "2026-12-29 14:31",
   "counts": {
-    "total": 100,
-    "scraped": 73,
+    "total": 99,
+    "scraped": 72,
     "manual": 8,
     "ranked": 20
   },
@@ -592,6 +592,23 @@
         "source": "huodongxing"
       },
       {
+        "id": "hdx-ea26f51c99",
+        "name": "人工智能训练师证书学习专题",
+        "org": "",
+        "category": "会议",
+        "city": "线上活动",
+        "online": true,
+        "venue": "",
+        "start": "2026-12-28",
+        "end": "",
+        "reg_deadline": "",
+        "fee": "",
+        "prize": 0,
+        "prize_text": "",
+        "url": "https://www.huodongxing.com/event/9893607626522",
+        "source": "huodongxing"
+      },
+      {
         "id": "hdx-5072d3515d",
         "name": "人工智能证书认证培训 | 工信部教考中心",
         "org": "",
@@ -623,23 +640,6 @@
         "prize": 0,
         "prize_text": "",
         "url": "https://www.huodongxing.com/event/9891885687800",
-        "source": "huodongxing"
-      },
-      {
-        "id": "hdx-790ae31762",
-        "name": "2026 GAIEC全球人工智能生态大会——AI全域增长峰会",
-        "org": "",
-        "category": "展会",
-        "city": "杭州",
-        "online": false,
-        "venue": "",
-        "start": "2026-12-28",
-        "end": "",
-        "reg_deadline": "",
-        "fee": "",
-        "prize": 0,
-        "prize_text": "",
-        "url": "https://www.huodongxing.com/event/5891589788300",
         "source": "huodongxing"
       },
       {
@@ -728,37 +728,20 @@
         "source": "huodongxing"
       },
       {
-        "id": "hdx-c77ce37842",
-        "name": "🤖 AI机器人亲子嘉年华 · 陪孩子玩转未来",
+        "id": "hdx-c6b8f0b688",
+        "name": "AI硬件&机器人商业化私享课",
         "org": "",
-        "category": "展会",
+        "category": "会议",
         "city": "上海",
         "online": false,
         "venue": "",
-        "start": "2026-11-28",
+        "start": "2026-12-30",
         "end": "",
         "reg_deadline": "",
         "fee": "",
         "prize": 0,
         "prize_text": "",
-        "url": "https://www.huodongxing.com/event/1888272690700",
-        "source": "huodongxing"
-      },
-      {
-        "id": "hdx-ffbc4d9611",
-        "name": "「具身引力」创业社区：怎么让机器人真干活",
-        "org": "",
-        "category": "会议",
-        "city": "北京",
-        "online": false,
-        "venue": "",
-        "start": "2026-12-29",
-        "end": "",
-        "reg_deadline": "",
-        "fee": "",
-        "prize": 0,
-        "prize_text": "",
-        "url": "https://www.huodongxing.com/event/3889874257900",
+        "url": "https://www.huodongxing.com/event/8893601390700",
         "source": "huodongxing"
       },
       {
@@ -813,7 +796,7 @@
         "source": "huodongxing"
       },
       {
-        "id": "hdx-5e8c265d63",
+        "id": "hdx-3dd2d0c2d2",
         "name": "科学家聚会《科技成果转化的中国答案100个科技成果转化实战案例》企业家创新沙龙",
         "org": "",
         "category": "会议",
@@ -826,7 +809,7 @@
         "fee": "",
         "prize": 0,
         "prize_text": "",
-        "url": "https://www.huodongxing.com/event/3864078426522",
+        "url": "https://www.huodongxing.com/event/7864078641911",
         "source": "huodongxing"
       },
       {
@@ -847,7 +830,7 @@
         "source": "huodongxing"
       },
       {
-        "id": "hdx-3dd2d0c2d2",
+        "id": "hdx-5e8c265d63",
         "name": "科学家聚会《科技成果转化的中国答案100个科技成果转化实战案例》企业家创新沙龙",
         "org": "",
         "category": "会议",
@@ -860,7 +843,7 @@
         "fee": "",
         "prize": 0,
         "prize_text": "",
-        "url": "https://www.huodongxing.com/event/7864078641911",
+        "url": "https://www.huodongxing.com/event/3864078426522",
         "source": "huodongxing"
       },
       {
@@ -933,6 +916,23 @@
       }
     ],
     "modelscope": [
+      {
+        "id": "ms-473",
+        "name": "魔搭勋章权益兑换开启！",
+        "org": "魔搭社区",
+        "category": "竞赛",
+        "city": "线上领取",
+        "online": false,
+        "venue": "",
+        "start": "",
+        "end": "",
+        "reg_deadline": "2027-01-28",
+        "fee": "",
+        "prize": 0,
+        "prize_text": "",
+        "url": "https://modelscope.cn/active/medal-rewards",
+        "source": "modelscope"
+      },
       {
         "id": "ms-467",
         "name": "2026 年度 EAI-100 正式开放申报！",
@@ -1084,23 +1084,6 @@
         "prize": 0,
         "prize_text": "",
         "url": "https://my.feishu.cn/share/base/form/shrcn9HT6A0PegjVkvVp0Og6mQA",
-        "source": "modelscope"
-      },
-      {
-        "id": "ms-443",
-        "name": "2026 高德空间智能开发者大赛正式开启！",
-        "org": "魔搭社区",
-        "category": "竞赛",
-        "city": "线上",
-        "online": true,
-        "venue": "",
-        "start": "",
-        "end": "",
-        "reg_deadline": "2026-12-27",
-        "fee": "",
-        "prize": 0,
-        "prize_text": "",
-        "url": "https://lbsai.amap.com/contests/tantuzhe",
         "source": "modelscope"
       }
     ],
@@ -1318,37 +1301,37 @@
     "ai-pick": {
       "status": "cached",
       "last_success_at": "2026-12-03 04:50",
-      "attempted_at": "2026-12-28 13:28",
+      "attempted_at": "2026-12-29 14:30",
       "count": 27
     },
     "huodongxing": {
       "status": "ok",
-      "last_success_at": "2026-12-28 13:28",
-      "attempted_at": "2026-12-28 13:28",
-      "count": 24
+      "last_success_at": "2026-12-29 14:31",
+      "attempted_at": "2026-12-29 14:30",
+      "count": 23
     },
     "modelscope": {
       "status": "ok",
-      "last_success_at": "2026-12-28 13:28",
-      "attempted_at": "2026-12-28 13:28",
+      "last_success_at": "2026-12-29 14:31",
+      "attempted_at": "2026-12-29 14:30",
       "count": 10
     },
     "segmentfault": {
       "status": "ok",
-      "last_success_at": "2026-12-28 13:28",
-      "attempted_at": "2026-12-28 13:28",
+      "last_success_at": "2026-12-29 14:31",
+      "attempted_at": "2026-12-29 14:30",
       "count": 3
     },
     "saikr": {
       "status": "ok",
-      "last_success_at": "2026-12-28 13:28",
-      "attempted_at": "2026-12-28 13:28",
+      "last_success_at": "2026-12-29 14:31",
+      "attempted_at": "2026-12-29 14:30",
       "count": 9
     },
     "rosedu": {
       "status": "ok",
-      "last_success_at": "2026-12-28 13:28",
-      "attempted_at": "2026-12-28 13:28",
+      "last_success_at": "2026-12-29 14:31",
+      "attempted_at": "2026-12-29 14:30",
       "count": 0
     }
   },
@@ -1888,23 +1871,6 @@
       "source": "ai-pick"
     },
     {
-      "id": "hdx-c77ce37842",
-      "name": "🤖 AI机器人亲子嘉年华 · 陪孩子玩转未来",
-      "org": "",
-      "category": "展会",
-      "city": "上海",
-      "online": false,
-      "venue": "",
-      "start": "2026-11-28",
-      "end": "",
-      "reg_deadline": "",
-      "fee": "",
-      "prize": 0,
-      "prize_text": "",
-      "url": "https://www.huodongxing.com/event/1888272690700",
-      "source": "huodongxing"
-    },
-    {
       "id": "aipick-f8b3e31d5d",
       "name": "杭州线下｜一人公司如何用 AI 搭建稳定的自动获客系统（亲橙里实战场）",
       "org": "乔川",
@@ -2262,12 +2228,12 @@
       "source": "saikr"
     },
     {
-      "id": "hdx-790ae31762",
-      "name": "2026 GAIEC全球人工智能生态大会——AI全域增长峰会",
+      "id": "hdx-ea26f51c99",
+      "name": "人工智能训练师证书学习专题",
       "org": "",
-      "category": "展会",
-      "city": "杭州",
-      "online": false,
+      "category": "会议",
+      "city": "线上活动",
+      "online": true,
       "venue": "",
       "start": "2026-12-28",
       "end": "",
@@ -2275,7 +2241,7 @@
       "fee": "",
       "prize": 0,
       "prize_text": "",
-      "url": "https://www.huodongxing.com/event/5891589788300",
+      "url": "https://www.huodongxing.com/event/9893607626522",
       "source": "huodongxing"
     },
     {
@@ -2310,23 +2276,6 @@
       "prize": 0,
       "prize_text": "",
       "url": "https://www.huodongxing.com/event/8882822976700",
-      "source": "huodongxing"
-    },
-    {
-      "id": "hdx-ffbc4d9611",
-      "name": "「具身引力」创业社区：怎么让机器人真干活",
-      "org": "",
-      "category": "会议",
-      "city": "北京",
-      "online": false,
-      "venue": "",
-      "start": "2026-12-29",
-      "end": "",
-      "reg_deadline": "",
-      "fee": "",
-      "prize": 0,
-      "prize_text": "",
-      "url": "https://www.huodongxing.com/event/3889874257900",
       "source": "huodongxing"
     },
     {
@@ -2398,6 +2347,23 @@
       "source": "huodongxing"
     },
     {
+      "id": "hdx-c6b8f0b688",
+      "name": "AI硬件&机器人商业化私享课",
+      "org": "",
+      "category": "会议",
+      "city": "上海",
+      "online": false,
+      "venue": "",
+      "start": "2026-12-30",
+      "end": "",
+      "reg_deadline": "",
+      "fee": "",
+      "prize": 0,
+      "prize_text": "",
+      "url": "https://www.huodongxing.com/event/8893601390700",
+      "source": "huodongxing"
+    },
+    {
       "id": "hdx-9c924f23aa",
       "name": "ESCE 商科硕博（大数据与机器人方向）｜AI 筑管理壁垒，竞逐职场高阶",
       "org": "",
@@ -2415,7 +2381,7 @@
       "source": "huodongxing"
     },
     {
-      "id": "hdx-5e8c265d63",
+      "id": "hdx-3dd2d0c2d2",
       "name": "科学家聚会《科技成果转化的中国答案100个科技成果转化实战案例》企业家创新沙龙",
       "org": "",
       "category": "会议",
@@ -2428,7 +2394,7 @@
       "fee": "",
       "prize": 0,
       "prize_text": "",
-      "url": "https://www.huodongxing.com/event/3864078426522",
+      "url": "https://www.huodongxing.com/event/7864078641911",
       "source": "huodongxing"
     },
     {
@@ -2922,6 +2888,23 @@
       "source": "ai-pick"
     },
     {
+      "id": "ms-473",
+      "name": "魔搭勋章权益兑换开启！",
+      "org": "魔搭社区",
+      "category": "竞赛",
+      "city": "线上领取",
+      "online": false,
+      "venue": "",
+      "start": "",
+      "end": "",
+      "reg_deadline": "2027-01-28",
+      "fee": "",
+      "prize": 0,
+      "prize_text": "",
+      "url": "https://modelscope.cn/active/medal-rewards",
+      "source": "modelscope"
+    },
+    {
       "id": "ms-467",
       "name": "2026 年度 EAI-100 正式开放申报！",
       "org": "魔搭社区",
@@ -3072,23 +3055,6 @@
       "prize": 0,
       "prize_text": "",
       "url": "https://my.feishu.cn/share/base/form/shrcn9HT6A0PegjVkvVp0Og6mQA",
-      "source": "modelscope"
-    },
-    {
-      "id": "ms-443",
-      "name": "2026 高德空间智能开发者大赛正式开启！",
-      "org": "魔搭社区",
-      "category": "竞赛",
-      "city": "线上",
-      "online": true,
-      "venue": "",
-      "start": "",
-      "end": "",
-      "reg_deadline": "2026-12-27",
-      "fee": "",
-      "prize": 0,
-      "prize_text": "",
-      "url": "https://lbsai.amap.com/contests/tantuzhe",
       "source": "modelscope"
     }
   ]
