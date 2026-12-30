@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-29 14:31",
+  "updated_at": "2026-12-30 13:37",
   "counts": {
-    "total": 99,
-    "scraped": 72,
+    "total": 95,
+    "scraped": 68,
     "manual": 8,
     "ranked": 20
   },
@@ -643,23 +643,6 @@
         "source": "huodongxing"
       },
       {
-        "id": "hdx-16c9fb8cd3",
-        "name": "2026【千投万创】“硬科技+人工智能”秋季专场线上路演！",
-        "org": "",
-        "category": "会议",
-        "city": "线上活动",
-        "online": true,
-        "venue": "",
-        "start": "2026-12-29",
-        "end": "",
-        "reg_deadline": "",
-        "fee": "",
-        "prize": 0,
-        "prize_text": "",
-        "url": "https://www.huodongxing.com/event/7888038126622",
-        "source": "huodongxing"
-      },
-      {
         "id": "hdx-f3257671e0",
         "name": "AI时代的企业家进阶之路｜法国雷恩商学院人工智能博士DBA",
         "org": "",
@@ -708,23 +691,6 @@
         "prize": 0,
         "prize_text": "",
         "url": "https://www.huodongxing.com/event/9879623098300",
-        "source": "huodongxing"
-      },
-      {
-        "id": "hdx-f9f8ed1b00",
-        "name": "【下午场-机器人/AIoT终端】AIZQ2026第二届粤港澳大湾区AI硬件嘉年华",
-        "org": "",
-        "category": "展会",
-        "city": "深圳",
-        "online": false,
-        "venue": "",
-        "start": "2026-12-29",
-        "end": "",
-        "reg_deadline": "",
-        "fee": "",
-        "prize": 0,
-        "prize_text": "",
-        "url": "https://www.huodongxing.com/event/8882822976700",
         "source": "huodongxing"
       },
       {
@@ -779,40 +745,6 @@
         "source": "huodongxing"
       },
       {
-        "id": "hdx-9c924f23aa",
-        "name": "ESCE 商科硕博（大数据与机器人方向）｜AI 筑管理壁垒，竞逐职场高阶",
-        "org": "",
-        "category": "会议",
-        "city": "上海",
-        "online": false,
-        "venue": "",
-        "start": "2026-12-30",
-        "end": "",
-        "reg_deadline": "",
-        "fee": "",
-        "prize": 0,
-        "prize_text": "",
-        "url": "https://www.huodongxing.com/event/7882377924511",
-        "source": "huodongxing"
-      },
-      {
-        "id": "hdx-3dd2d0c2d2",
-        "name": "科学家聚会《科技成果转化的中国答案100个科技成果转化实战案例》企业家创新沙龙",
-        "org": "",
-        "category": "会议",
-        "city": "线上活动",
-        "online": true,
-        "venue": "",
-        "start": "2026-12-31",
-        "end": "",
-        "reg_deadline": "",
-        "fee": "",
-        "prize": 0,
-        "prize_text": "",
-        "url": "https://www.huodongxing.com/event/7864078641911",
-        "source": "huodongxing"
-      },
-      {
         "id": "hdx-65065acbe0",
         "name": "泉州企业家创新沙龙《科技成果转化的中国答案100个科技成果转化实战案例》科学家聚会",
         "org": "",
@@ -847,6 +779,23 @@
         "source": "huodongxing"
       },
       {
+        "id": "hdx-53b2b554eb",
+        "name": "泉州企业家创新沙龙《科技成果转化的中国答案100个科技成果转化实战案例》科学家聚会",
+        "org": "",
+        "category": "会议",
+        "city": "福建泉州",
+        "online": false,
+        "venue": "",
+        "start": "2026-12-31",
+        "end": "",
+        "reg_deadline": "",
+        "fee": "",
+        "prize": 0,
+        "prize_text": "",
+        "url": "https://www.huodongxing.com/event/5886535868800",
+        "source": "huodongxing"
+      },
+      {
         "id": "hdx-a6ed97ff59",
         "name": "国际商务、大数据与机器人方向 工商管理硕士/博士项目 ESCE法国高等对外贸易学院",
         "org": "",
@@ -864,37 +813,20 @@
         "source": "huodongxing"
       },
       {
-        "id": "hdx-4c428db916",
-        "name": "洞悉全域，焕新跨境——2027跨境电商行业数据报告大会",
+        "id": "hdx-9c924f23aa",
+        "name": "ESCE 商科硕博（大数据与机器人方向）｜AI 筑管理壁垒，竞逐职场高阶",
         "org": "",
-        "category": "展会",
-        "city": "深圳",
+        "category": "会议",
+        "city": "上海",
         "online": false,
         "venue": "",
-        "start": "2026-12-29",
+        "start": "2026-12-30",
         "end": "",
         "reg_deadline": "",
         "fee": "",
         "prize": 0,
         "prize_text": "",
-        "url": "https://www.huodongxing.com/event/4892185139900",
-        "source": "huodongxing"
-      },
-      {
-        "id": "hdx-8a0eeb9432",
-        "name": "2027跨境电商行业数据报告大会——洞悉全域，焕新跨境",
-        "org": "",
-        "category": "展会",
-        "city": "深圳",
-        "online": false,
-        "venue": "",
-        "start": "2026-12-29",
-        "end": "",
-        "reg_deadline": "",
-        "fee": "",
-        "prize": 0,
-        "prize_text": "",
-        "url": "https://www.huodongxing.com/event/6892148868200",
+        "url": "https://www.huodongxing.com/event/7882377924511",
         "source": "huodongxing"
       },
       {
@@ -1301,37 +1233,37 @@
     "ai-pick": {
       "status": "cached",
       "last_success_at": "2026-12-03 04:50",
-      "attempted_at": "2026-12-29 14:30",
+      "attempted_at": "2026-12-30 13:37",
       "count": 27
     },
     "huodongxing": {
       "status": "ok",
-      "last_success_at": "2026-12-29 14:31",
-      "attempted_at": "2026-12-29 14:30",
-      "count": 23
+      "last_success_at": "2026-12-30 13:37",
+      "attempted_at": "2026-12-30 13:37",
+      "count": 19
     },
     "modelscope": {
       "status": "ok",
-      "last_success_at": "2026-12-29 14:31",
-      "attempted_at": "2026-12-29 14:30",
+      "last_success_at": "2026-12-30 13:37",
+      "attempted_at": "2026-12-30 13:37",
       "count": 10
     },
     "segmentfault": {
       "status": "ok",
-      "last_success_at": "2026-12-29 14:31",
-      "attempted_at": "2026-12-29 14:30",
+      "last_success_at": "2026-12-30 13:37",
+      "attempted_at": "2026-12-30 13:37",
       "count": 3
     },
     "saikr": {
       "status": "ok",
-      "last_success_at": "2026-12-29 14:31",
-      "attempted_at": "2026-12-29 14:30",
+      "last_success_at": "2026-12-30 13:37",
+      "attempted_at": "2026-12-30 13:37",
       "count": 9
     },
     "rosedu": {
       "status": "ok",
-      "last_success_at": "2026-12-29 14:31",
-      "attempted_at": "2026-12-29 14:30",
+      "last_success_at": "2026-12-30 13:37",
+      "attempted_at": "2026-12-30 13:37",
       "count": 0
     }
   },
@@ -2245,74 +2177,6 @@
       "source": "huodongxing"
     },
     {
-      "id": "hdx-16c9fb8cd3",
-      "name": "2026【千投万创】“硬科技+人工智能”秋季专场线上路演！",
-      "org": "",
-      "category": "会议",
-      "city": "线上活动",
-      "online": true,
-      "venue": "",
-      "start": "2026-12-29",
-      "end": "",
-      "reg_deadline": "",
-      "fee": "",
-      "prize": 0,
-      "prize_text": "",
-      "url": "https://www.huodongxing.com/event/7888038126622",
-      "source": "huodongxing"
-    },
-    {
-      "id": "hdx-f9f8ed1b00",
-      "name": "【下午场-机器人/AIoT终端】AIZQ2026第二届粤港澳大湾区AI硬件嘉年华",
-      "org": "",
-      "category": "展会",
-      "city": "深圳",
-      "online": false,
-      "venue": "",
-      "start": "2026-12-29",
-      "end": "",
-      "reg_deadline": "",
-      "fee": "",
-      "prize": 0,
-      "prize_text": "",
-      "url": "https://www.huodongxing.com/event/8882822976700",
-      "source": "huodongxing"
-    },
-    {
-      "id": "hdx-4c428db916",
-      "name": "洞悉全域，焕新跨境——2027跨境电商行业数据报告大会",
-      "org": "",
-      "category": "展会",
-      "city": "深圳",
-      "online": false,
-      "venue": "",
-      "start": "2026-12-29",
-      "end": "",
-      "reg_deadline": "",
-      "fee": "",
-      "prize": 0,
-      "prize_text": "",
-      "url": "https://www.huodongxing.com/event/4892185139900",
-      "source": "huodongxing"
-    },
-    {
-      "id": "hdx-8a0eeb9432",
-      "name": "2027跨境电商行业数据报告大会——洞悉全域，焕新跨境",
-      "org": "",
-      "category": "展会",
-      "city": "深圳",
-      "online": false,
-      "venue": "",
-      "start": "2026-12-29",
-      "end": "",
-      "reg_deadline": "",
-      "fee": "",
-      "prize": 0,
-      "prize_text": "",
-      "url": "https://www.huodongxing.com/event/6892148868200",
-      "source": "huodongxing"
-    },
-    {
       "id": "saikr-511df9a8ef",
       "name": "【即将截止】高校大学生智能创新与计算机技能应用挑战赛——新媒体技能赛道",
       "org": "",
@@ -2381,23 +2245,6 @@
       "source": "huodongxing"
     },
     {
-      "id": "hdx-3dd2d0c2d2",
-      "name": "科学家聚会《科技成果转化的中国答案100个科技成果转化实战案例》企业家创新沙龙",
-      "org": "",
-      "category": "会议",
-      "city": "线上活动",
-      "online": true,
-      "venue": "",
-      "start": "2026-12-31",
-      "end": "",
-      "reg_deadline": "",
-      "fee": "",
-      "prize": 0,
-      "prize_text": "",
-      "url": "https://www.huodongxing.com/event/7864078641911",
-      "source": "huodongxing"
-    },
-    {
       "id": "hdx-65065acbe0",
       "name": "泉州企业家创新沙龙《科技成果转化的中国答案100个科技成果转化实战案例》科学家聚会",
       "org": "",
@@ -2412,6 +2259,23 @@
       "prize": 0,
       "prize_text": "",
       "url": "https://www.huodongxing.com/event/4886535868500",
+      "source": "huodongxing"
+    },
+    {
+      "id": "hdx-5e8c265d63",
+      "name": "科学家聚会《科技成果转化的中国答案100个科技成果转化实战案例》企业家创新沙龙",
+      "org": "",
+      "category": "会议",
+      "city": "线上活动",
+      "online": true,
+      "venue": "",
+      "start": "2026-12-31",
+      "end": "",
+      "reg_deadline": "",
+      "fee": "",
+      "prize": 0,
+      "prize_text": "",
+      "url": "https://www.huodongxing.com/event/3864078426522",
       "source": "huodongxing"
     },
     {
