@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 13:37",
+  "updated_at": "2026-12-31 13:39",
   "counts": {
     "total": 95,
     "scraped": 68,
@@ -575,23 +575,6 @@
         "source": "huodongxing"
       },
       {
-        "id": "hdx-db0249d9be",
-        "name": "上海合伙人招募｜全球人工智能大会GAIC",
-        "org": "",
-        "category": "展会",
-        "city": "上海",
-        "online": false,
-        "venue": "",
-        "start": "2026-12-30",
-        "end": "",
-        "reg_deadline": "",
-        "fee": "",
-        "prize": 0,
-        "prize_text": "",
-        "url": "https://www.huodongxing.com/event/4890840367700",
-        "source": "huodongxing"
-      },
-      {
         "id": "hdx-ea26f51c99",
         "name": "人工智能训练师证书学习专题",
         "org": "",
@@ -694,23 +677,6 @@
         "source": "huodongxing"
       },
       {
-        "id": "hdx-c6b8f0b688",
-        "name": "AI硬件&机器人商业化私享课",
-        "org": "",
-        "category": "会议",
-        "city": "上海",
-        "online": false,
-        "venue": "",
-        "start": "2026-12-30",
-        "end": "",
-        "reg_deadline": "",
-        "fee": "",
-        "prize": 0,
-        "prize_text": "",
-        "url": "https://www.huodongxing.com/event/8893601390700",
-        "source": "huodongxing"
-      },
-      {
         "id": "hdx-0a3c0b3286",
         "name": "机器人行业 AI 应用实战课｜用 WorkBuddy 做报表、查专利、看懂技术路线",
         "org": "",
@@ -742,6 +708,23 @@
         "prize": 0,
         "prize_text": "",
         "url": "https://www.huodongxing.com/event/4891027264500",
+        "source": "huodongxing"
+      },
+      {
+        "id": "hdx-9c924f23aa",
+        "name": "ESCE 商科硕博（大数据与机器人方向）｜AI 筑管理壁垒，竞逐职场高阶",
+        "org": "",
+        "category": "会议",
+        "city": "上海",
+        "online": false,
+        "venue": "",
+        "start": "2026-12-30",
+        "end": "",
+        "reg_deadline": "",
+        "fee": "",
+        "prize": 0,
+        "prize_text": "",
+        "url": "https://www.huodongxing.com/event/7882377924511",
         "source": "huodongxing"
       },
       {
@@ -810,23 +793,6 @@
         "prize": 0,
         "prize_text": "",
         "url": "https://www.huodongxing.com/event/3883066722311",
-        "source": "huodongxing"
-      },
-      {
-        "id": "hdx-9c924f23aa",
-        "name": "ESCE 商科硕博（大数据与机器人方向）｜AI 筑管理壁垒，竞逐职场高阶",
-        "org": "",
-        "category": "会议",
-        "city": "上海",
-        "online": false,
-        "venue": "",
-        "start": "2026-12-30",
-        "end": "",
-        "reg_deadline": "",
-        "fee": "",
-        "prize": 0,
-        "prize_text": "",
-        "url": "https://www.huodongxing.com/event/7882377924511",
         "source": "huodongxing"
       },
       {
@@ -900,23 +866,6 @@
         "source": "modelscope"
       },
       {
-        "id": "ms-468",
-        "name": "2027 ROS冬季学校（湖南大学站）招生公告：1月17日至20日，诚邀您共赴长沙",
-        "org": "魔搭社区",
-        "category": "竞赛",
-        "city": "线上",
-        "online": true,
-        "venue": "",
-        "start": "",
-        "end": "",
-        "reg_deadline": "2027-01-01",
-        "fee": "",
-        "prize": 0,
-        "prize_text": "",
-        "url": "#小程序://智谷未来/i0jkQxVlvoDeNsg",
-        "source": "modelscope"
-      },
-      {
         "id": "ms-451",
         "name": "Build on SGLang 线上黑客松",
         "org": "魔搭社区",
@@ -934,20 +883,20 @@
         "source": "modelscope"
       },
       {
-        "id": "ms-462",
-        "name": "HappyWan 「万千好戏点映礼」影评人招募！",
+        "id": "ms-468",
+        "name": "2027 ROS冬季学校（湖南大学站）招生公告：1月17日至20日，诚邀您共赴长沙",
         "org": "魔搭社区",
         "category": "竞赛",
-        "city": "杭州",
+        "city": "湖南",
         "online": false,
         "venue": "",
         "start": "",
         "end": "",
-        "reg_deadline": "2026-12-23",
+        "reg_deadline": "2027-01-01",
         "fee": "",
         "prize": 0,
         "prize_text": "",
-        "url": "https://fm.alibaba-inc.com/nu/agora?s=AD&activityId=138056",
+        "url": "#小程序://智谷未来/i0jkQxVlvoDeNsg",
         "source": "modelscope"
       },
       {
@@ -1002,11 +951,11 @@
         "source": "modelscope"
       },
       {
-        "id": "ms-458",
-        "name": "企业 AI 开发者日",
+        "id": "ms-462",
+        "name": "HappyWan 「万千好戏点映礼」影评人招募！",
         "org": "魔搭社区",
         "category": "竞赛",
-        "city": "上海",
+        "city": "杭州",
         "online": false,
         "venue": "",
         "start": "",
@@ -1015,7 +964,24 @@
         "fee": "",
         "prize": 0,
         "prize_text": "",
-        "url": "https://my.feishu.cn/share/base/form/shrcn9HT6A0PegjVkvVp0Og6mQA",
+        "url": "https://fm.alibaba-inc.com/nu/agora?s=AD&activityId=138056",
+        "source": "modelscope"
+      },
+      {
+        "id": "ms-459",
+        "name": "报名开启｜“开源共享，智见未来”主题论坛：顶尖产学研阵容齐聚香港，共话 AI 开源新未来",
+        "org": "魔搭社区",
+        "category": "竞赛",
+        "city": "香港",
+        "online": false,
+        "venue": "",
+        "start": "",
+        "end": "",
+        "reg_deadline": "2026-12-22",
+        "fee": "",
+        "prize": 0,
+        "prize_text": "",
+        "url": "https://v.wjx.cn/vm/PLDcXDW.aspx",
         "source": "modelscope"
       }
     ],
@@ -1225,6 +1191,40 @@
         "prize_text": "",
         "url": "https://m.saikr.com/vse/GJYX26",
         "source": "saikr"
+      },
+      {
+        "id": "saikr-9f55d6eab6",
+        "name": "启元人工智能大赛·上海应用技术大学校级分赛",
+        "org": "",
+        "category": "竞赛",
+        "city": "线上",
+        "online": true,
+        "venue": "",
+        "start": "2027-01-09",
+        "end": "2027-01-18",
+        "reg_deadline": "2027-01-18",
+        "fee": "",
+        "prize": 0,
+        "prize_text": "",
+        "url": "https://m.saikr.com/vse/63979",
+        "source": "saikr"
+      },
+      {
+        "id": "saikr-7dae7c3aa6",
+        "name": "【2026-2027跨年专题赛】第四届大学生信息系统创新大赛--网络安全巅峰赛",
+        "org": "",
+        "category": "竞赛",
+        "city": "线上",
+        "online": true,
+        "venue": "",
+        "start": "2027-01-23",
+        "end": "2027-01-24",
+        "reg_deadline": "2027-01-24",
+        "fee": "",
+        "prize": 0,
+        "prize_text": "",
+        "url": "https://m.saikr.com/vse/Cyber202602",
+        "source": "saikr"
       }
     ],
     "rosedu": []
@@ -1233,37 +1233,37 @@
     "ai-pick": {
       "status": "cached",
       "last_success_at": "2026-12-03 04:50",
-      "attempted_at": "2026-12-30 13:37",
+      "attempted_at": "2026-12-31 13:38",
       "count": 27
     },
     "huodongxing": {
       "status": "ok",
-      "last_success_at": "2026-12-30 13:37",
-      "attempted_at": "2026-12-30 13:37",
-      "count": 19
+      "last_success_at": "2026-12-31 13:38",
+      "attempted_at": "2026-12-31 13:38",
+      "count": 17
     },
     "modelscope": {
       "status": "ok",
-      "last_success_at": "2026-12-30 13:37",
-      "attempted_at": "2026-12-30 13:37",
+      "last_success_at": "2026-12-31 13:39",
+      "attempted_at": "2026-12-31 13:38",
       "count": 10
     },
     "segmentfault": {
       "status": "ok",
-      "last_success_at": "2026-12-30 13:37",
-      "attempted_at": "2026-12-30 13:37",
+      "last_success_at": "2026-12-31 13:39",
+      "attempted_at": "2026-12-31 13:38",
       "count": 3
     },
     "saikr": {
       "status": "ok",
-      "last_success_at": "2026-12-30 13:37",
-      "attempted_at": "2026-12-30 13:37",
-      "count": 9
+      "last_success_at": "2026-12-31 13:39",
+      "attempted_at": "2026-12-31 13:38",
+      "count": 11
     },
     "rosedu": {
       "status": "ok",
-      "last_success_at": "2026-12-30 13:37",
-      "attempted_at": "2026-12-30 13:37",
+      "last_success_at": "2026-12-31 13:39",
+      "attempted_at": "2026-12-31 13:38",
       "count": 0
     }
   },
@@ -2194,40 +2194,6 @@
       "source": "saikr"
     },
     {
-      "id": "hdx-db0249d9be",
-      "name": "上海合伙人招募｜全球人工智能大会GAIC",
-      "org": "",
-      "category": "展会",
-      "city": "上海",
-      "online": false,
-      "venue": "",
-      "start": "2026-12-30",
-      "end": "",
-      "reg_deadline": "",
-      "fee": "",
-      "prize": 0,
-      "prize_text": "",
-      "url": "https://www.huodongxing.com/event/4890840367700",
-      "source": "huodongxing"
-    },
-    {
-      "id": "hdx-c6b8f0b688",
-      "name": "AI硬件&机器人商业化私享课",
-      "org": "",
-      "category": "会议",
-      "city": "上海",
-      "online": false,
-      "venue": "",
-      "start": "2026-12-30",
-      "end": "",
-      "reg_deadline": "",
-      "fee": "",
-      "prize": 0,
-      "prize_text": "",
-      "url": "https://www.huodongxing.com/event/8893601390700",
-      "source": "huodongxing"
-    },
-    {
       "id": "hdx-9c924f23aa",
       "name": "ESCE 商科硕博（大数据与机器人方向）｜AI 筑管理壁垒，竞逐职场高阶",
       "org": "",
@@ -2313,6 +2279,23 @@
       "source": "saikr"
     },
     {
+      "id": "saikr-9f55d6eab6",
+      "name": "启元人工智能大赛·上海应用技术大学校级分赛",
+      "org": "",
+      "category": "竞赛",
+      "city": "线上",
+      "online": true,
+      "venue": "",
+      "start": "2027-01-09",
+      "end": "2027-01-18",
+      "reg_deadline": "2027-01-18",
+      "fee": "",
+      "prize": 0,
+      "prize_text": "",
+      "url": "https://m.saikr.com/vse/63979",
+      "source": "saikr"
+    },
+    {
       "id": "saikr-d45728066e",
       "name": "GLOBAL ECHO AI大学生国际传播英语能力大赛",
       "org": "",
@@ -2361,6 +2344,23 @@
       "prize": 0,
       "prize_text": "",
       "url": "https://m.saikr.com/vse/GJYX26",
+      "source": "saikr"
+    },
+    {
+      "id": "saikr-7dae7c3aa6",
+      "name": "【2026-2027跨年专题赛】第四届大学生信息系统创新大赛--网络安全巅峰赛",
+      "org": "",
+      "category": "竞赛",
+      "city": "线上",
+      "online": true,
+      "venue": "",
+      "start": "2027-01-23",
+      "end": "2027-01-24",
+      "reg_deadline": "2027-01-24",
+      "fee": "",
+      "prize": 0,
+      "prize_text": "",
+      "url": "https://m.saikr.com/vse/Cyber202602",
       "source": "saikr"
     },
     {
@@ -2803,23 +2803,6 @@
       "source": "modelscope"
     },
     {
-      "id": "ms-468",
-      "name": "2027 ROS冬季学校（湖南大学站）招生公告：1月17日至20日，诚邀您共赴长沙",
-      "org": "魔搭社区",
-      "category": "竞赛",
-      "city": "线上",
-      "online": true,
-      "venue": "",
-      "start": "",
-      "end": "",
-      "reg_deadline": "2027-01-01",
-      "fee": "",
-      "prize": 0,
-      "prize_text": "",
-      "url": "#小程序://智谷未来/i0jkQxVlvoDeNsg",
-      "source": "modelscope"
-    },
-    {
       "id": "ms-451",
       "name": "Build on SGLang 线上黑客松",
       "org": "魔搭社区",
@@ -2837,20 +2820,20 @@
       "source": "modelscope"
     },
     {
-      "id": "ms-462",
-      "name": "HappyWan 「万千好戏点映礼」影评人招募！",
+      "id": "ms-468",
+      "name": "2027 ROS冬季学校（湖南大学站）招生公告：1月17日至20日，诚邀您共赴长沙",
       "org": "魔搭社区",
       "category": "竞赛",
-      "city": "杭州",
+      "city": "湖南",
       "online": false,
       "venue": "",
       "start": "",
       "end": "",
-      "reg_deadline": "2026-12-23",
+      "reg_deadline": "2027-01-01",
       "fee": "",
       "prize": 0,
       "prize_text": "",
-      "url": "https://fm.alibaba-inc.com/nu/agora?s=AD&activityId=138056",
+      "url": "#小程序://智谷未来/i0jkQxVlvoDeNsg",
       "source": "modelscope"
     },
     {
@@ -2905,11 +2888,11 @@
       "source": "modelscope"
     },
     {
-      "id": "ms-458",
-      "name": "企业 AI 开发者日",
+      "id": "ms-462",
+      "name": "HappyWan 「万千好戏点映礼」影评人招募！",
       "org": "魔搭社区",
       "category": "竞赛",
-      "city": "上海",
+      "city": "杭州",
       "online": false,
       "venue": "",
       "start": "",
@@ -2918,7 +2901,24 @@
       "fee": "",
       "prize": 0,
       "prize_text": "",
-      "url": "https://my.feishu.cn/share/base/form/shrcn9HT6A0PegjVkvVp0Og6mQA",
+      "url": "https://fm.alibaba-inc.com/nu/agora?s=AD&activityId=138056",
+      "source": "modelscope"
+    },
+    {
+      "id": "ms-459",
+      "name": "报名开启｜“开源共享，智见未来”主题论坛：顶尖产学研阵容齐聚香港，共话 AI 开源新未来",
+      "org": "魔搭社区",
+      "category": "竞赛",
+      "city": "香港",
+      "online": false,
+      "venue": "",
+      "start": "",
+      "end": "",
+      "reg_deadline": "2026-12-22",
+      "fee": "",
+      "prize": 0,
+      "prize_text": "",
+      "url": "https://v.wjx.cn/vm/PLDcXDW.aspx",
       "source": "modelscope"
     }
   ]
