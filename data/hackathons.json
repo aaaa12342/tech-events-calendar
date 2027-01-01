@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 13:39",
+  "updated_at": "2027-01-01 13:58",
   "counts": {
     "total": 95,
     "scraped": 68,
@@ -7,7 +7,8 @@
     "ranked": 20
   },
   "errors": [
-    "ai-pick: ValueError: 重复活动 ID: aipick-49cf66d7a7"
+    "ai-pick: ValueError: 重复活动 ID: aipick-49cf66d7a7",
+    "huodongxing: ValueError: 来源返回零条，保留缓存等待确认"
   ],
   "source_cache": {
     "ai-pick": [
@@ -1057,57 +1058,6 @@
         "source": "saikr"
       },
       {
-        "id": "saikr-7e38ded1f8",
-        "name": "2026年高校大学生AI服务技能大赛-专业赛道",
-        "org": "",
-        "category": "竞赛",
-        "city": "线上",
-        "online": true,
-        "venue": "",
-        "start": "2026-08-17",
-        "end": "2026-12-31",
-        "reg_deadline": "2026-12-31",
-        "fee": "",
-        "prize": 0,
-        "prize_text": "",
-        "url": "https://m.saikr.com/vse/AIFW2026",
-        "source": "saikr"
-      },
-      {
-        "id": "saikr-e7ddf95ca2",
-        "name": "2026 “AI生成世界”— AI图像图形技术创新大赛【AI生成图像赛道】",
-        "org": "",
-        "category": "竞赛",
-        "city": "线上",
-        "online": true,
-        "venue": "",
-        "start": "2026-11-04",
-        "end": "2027-01-04",
-        "reg_deadline": "2026-12-31",
-        "fee": "",
-        "prize": 0,
-        "prize_text": "",
-        "url": "https://m.saikr.com/vse/AIGC2601",
-        "source": "saikr"
-      },
-      {
-        "id": "saikr-6ca9a4ec0d",
-        "name": "2026 “AI生成世界”— AI图像图形技术创新大赛【AI生成视频赛道】",
-        "org": "",
-        "category": "竞赛",
-        "city": "线上",
-        "online": true,
-        "venue": "",
-        "start": "2026-11-04",
-        "end": "2027-01-04",
-        "reg_deadline": "2026-12-31",
-        "fee": "",
-        "prize": 0,
-        "prize_text": "",
-        "url": "https://m.saikr.com/vse/AIGC2602",
-        "source": "saikr"
-      },
-      {
         "id": "saikr-aa6f4263a9",
         "name": "2026年大学生统计科学与算法编程挑战赛——数据统计赛项",
         "org": "",
@@ -1225,6 +1175,57 @@
         "prize_text": "",
         "url": "https://m.saikr.com/vse/Cyber202602",
         "source": "saikr"
+      },
+      {
+        "id": "saikr-8911ebf8a9",
+        "name": "【27跨年专题赛】EDA设计与开发竞答大赛",
+        "org": "",
+        "category": "竞赛",
+        "city": "线上",
+        "online": true,
+        "venue": "",
+        "start": "2027-01-23",
+        "end": "2027-01-24",
+        "reg_deadline": "2027-01-24",
+        "fee": "",
+        "prize": 0,
+        "prize_text": "",
+        "url": "https://m.saikr.com/vse/EDA2026",
+        "source": "saikr"
+      },
+      {
+        "id": "saikr-bb6b6dfddb",
+        "name": "2026-2027华智·高校大学生物联网大赛",
+        "org": "",
+        "category": "竞赛",
+        "city": "线上",
+        "online": true,
+        "venue": "",
+        "start": "2027-01-24",
+        "end": "2027-01-24",
+        "reg_deadline": "2027-01-24",
+        "fee": "",
+        "prize": 0,
+        "prize_text": "",
+        "url": "https://m.saikr.com/vse/WLWHZ",
+        "source": "saikr"
+      },
+      {
+        "id": "saikr-028fcfa16a",
+        "name": "2027年“工算杯”大学生智能计算与应用大赛-网络信息安全赛",
+        "org": "",
+        "category": "竞赛",
+        "city": "线上",
+        "online": true,
+        "venue": "",
+        "start": "2026-12-21",
+        "end": "2027-01-24",
+        "reg_deadline": "2027-01-24",
+        "fee": "",
+        "prize": 0,
+        "prize_text": "",
+        "url": "https://m.saikr.com/vse/GSCup2027NIS",
+        "source": "saikr"
       }
     ],
     "rosedu": []
@@ -1233,37 +1234,37 @@
     "ai-pick": {
       "status": "cached",
       "last_success_at": "2026-12-03 04:50",
-      "attempted_at": "2026-12-31 13:38",
+      "attempted_at": "2027-01-01 13:57",
       "count": 27
     },
     "huodongxing": {
-      "status": "ok",
+      "status": "cached",
       "last_success_at": "2026-12-31 13:38",
-      "attempted_at": "2026-12-31 13:38",
+      "attempted_at": "2027-01-01 13:57",
       "count": 17
     },
     "modelscope": {
       "status": "ok",
-      "last_success_at": "2026-12-31 13:39",
-      "attempted_at": "2026-12-31 13:38",
+      "last_success_at": "2027-01-01 13:58",
+      "attempted_at": "2027-01-01 13:57",
       "count": 10
     },
     "segmentfault": {
       "status": "ok",
-      "last_success_at": "2026-12-31 13:39",
-      "attempted_at": "2026-12-31 13:38",
+      "last_success_at": "2027-01-01 13:58",
+      "attempted_at": "2027-01-01 13:57",
       "count": 3
     },
     "saikr": {
       "status": "ok",
-      "last_success_at": "2026-12-31 13:39",
-      "attempted_at": "2026-12-31 13:38",
+      "last_success_at": "2027-01-01 13:58",
+      "attempted_at": "2027-01-01 13:57",
       "count": 11
     },
     "rosedu": {
       "status": "ok",
-      "last_success_at": "2026-12-31 13:39",
-      "attempted_at": "2026-12-31 13:38",
+      "last_success_at": "2027-01-01 13:58",
+      "attempted_at": "2027-01-01 13:57",
       "count": 0
     }
   },
@@ -1460,23 +1461,6 @@
       "prize_text": "奖金池 ¥40,000，一等奖 ¥30,000；附 CCL 2026 学术会议报告机会",
       "url": "https://tianchi.aliyun.com/competition/entrance/532479",
       "source": "ai-pick"
-    },
-    {
-      "id": "saikr-7e38ded1f8",
-      "name": "2026年高校大学生AI服务技能大赛-专业赛道",
-      "org": "",
-      "category": "竞赛",
-      "city": "线上",
-      "online": true,
-      "venue": "",
-      "start": "2026-08-17",
-      "end": "2026-12-31",
-      "reg_deadline": "2026-12-31",
-      "fee": "",
-      "prize": 0,
-      "prize_text": "",
-      "url": "https://m.saikr.com/vse/AIFW2026",
-      "source": "saikr"
     },
     {
       "id": "aipick-1d928c05e2",
@@ -1682,40 +1666,6 @@
       "url": "https://icpc.global/",
       "notice_url": "",
       "source": "ranked"
-    },
-    {
-      "id": "saikr-e7ddf95ca2",
-      "name": "2026 “AI生成世界”— AI图像图形技术创新大赛【AI生成图像赛道】",
-      "org": "",
-      "category": "竞赛",
-      "city": "线上",
-      "online": true,
-      "venue": "",
-      "start": "2026-11-04",
-      "end": "2027-01-04",
-      "reg_deadline": "2026-12-31",
-      "fee": "",
-      "prize": 0,
-      "prize_text": "",
-      "url": "https://m.saikr.com/vse/AIGC2601",
-      "source": "saikr"
-    },
-    {
-      "id": "saikr-6ca9a4ec0d",
-      "name": "2026 “AI生成世界”— AI图像图形技术创新大赛【AI生成视频赛道】",
-      "org": "",
-      "category": "竞赛",
-      "city": "线上",
-      "online": true,
-      "venue": "",
-      "start": "2026-11-04",
-      "end": "2027-01-04",
-      "reg_deadline": "2026-12-31",
-      "fee": "",
-      "prize": 0,
-      "prize_text": "",
-      "url": "https://m.saikr.com/vse/AIGC2602",
-      "source": "saikr"
     },
     {
       "id": "aipick-5ef28e06d4",
@@ -2058,6 +2008,23 @@
       "source": "huodongxing"
     },
     {
+      "id": "saikr-028fcfa16a",
+      "name": "2027年“工算杯”大学生智能计算与应用大赛-网络信息安全赛",
+      "org": "",
+      "category": "竞赛",
+      "city": "线上",
+      "online": true,
+      "venue": "",
+      "start": "2026-12-21",
+      "end": "2027-01-24",
+      "reg_deadline": "2027-01-24",
+      "fee": "",
+      "prize": 0,
+      "prize_text": "",
+      "url": "https://m.saikr.com/vse/GSCup2027NIS",
+      "source": "saikr"
+    },
+    {
       "id": "aipick-c19c0cdb7a",
       "name": "第三届中国具身智能与人形机器人创新峰会",
       "org": "EAI Summit 2026组委会",
@@ -2361,6 +2328,40 @@
       "prize": 0,
       "prize_text": "",
       "url": "https://m.saikr.com/vse/Cyber202602",
+      "source": "saikr"
+    },
+    {
+      "id": "saikr-8911ebf8a9",
+      "name": "【27跨年专题赛】EDA设计与开发竞答大赛",
+      "org": "",
+      "category": "竞赛",
+      "city": "线上",
+      "online": true,
+      "venue": "",
+      "start": "2027-01-23",
+      "end": "2027-01-24",
+      "reg_deadline": "2027-01-24",
+      "fee": "",
+      "prize": 0,
+      "prize_text": "",
+      "url": "https://m.saikr.com/vse/EDA2026",
+      "source": "saikr"
+    },
+    {
+      "id": "saikr-bb6b6dfddb",
+      "name": "2026-2027华智·高校大学生物联网大赛",
+      "org": "",
+      "category": "竞赛",
+      "city": "线上",
+      "online": true,
+      "venue": "",
+      "start": "2027-01-24",
+      "end": "2027-01-24",
+      "reg_deadline": "2027-01-24",
+      "fee": "",
+      "prize": 0,
+      "prize_text": "",
+      "url": "https://m.saikr.com/vse/WLWHZ",
       "source": "saikr"
     },
     {
