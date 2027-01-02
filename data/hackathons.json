@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-01 13:58",
+  "updated_at": "2027-01-02 13:28",
   "counts": {
-    "total": 95,
-    "scraped": 68,
+    "total": 94,
+    "scraped": 67,
     "manual": 8,
     "ranked": 20
   },
@@ -1234,37 +1234,37 @@
     "ai-pick": {
       "status": "cached",
       "last_success_at": "2026-12-03 04:50",
-      "attempted_at": "2027-01-01 13:57",
-      "count": 27
+      "attempted_at": "2027-01-02 13:27",
+      "count": 26
     },
     "huodongxing": {
       "status": "cached",
       "last_success_at": "2026-12-31 13:38",
-      "attempted_at": "2027-01-01 13:57",
+      "attempted_at": "2027-01-02 13:27",
       "count": 17
     },
     "modelscope": {
       "status": "ok",
-      "last_success_at": "2027-01-01 13:58",
-      "attempted_at": "2027-01-01 13:57",
+      "last_success_at": "2027-01-02 13:28",
+      "attempted_at": "2027-01-02 13:27",
       "count": 10
     },
     "segmentfault": {
       "status": "ok",
-      "last_success_at": "2027-01-01 13:58",
-      "attempted_at": "2027-01-01 13:57",
+      "last_success_at": "2027-01-02 13:28",
+      "attempted_at": "2027-01-02 13:27",
       "count": 3
     },
     "saikr": {
       "status": "ok",
-      "last_success_at": "2027-01-01 13:58",
-      "attempted_at": "2027-01-01 13:57",
+      "last_success_at": "2027-01-02 13:28",
+      "attempted_at": "2027-01-02 13:27",
       "count": 11
     },
     "rosedu": {
       "status": "ok",
-      "last_success_at": "2027-01-01 13:58",
-      "attempted_at": "2027-01-01 13:57",
+      "last_success_at": "2027-01-02 13:28",
+      "attempted_at": "2027-01-02 13:27",
       "count": 0
     }
   },
@@ -1750,23 +1750,6 @@
       "prize": 0,
       "prize_text": "",
       "url": "https://discovery.intern-ai.org.cn/activity/reasearch-acceleration-camp",
-      "source": "ai-pick"
-    },
-    {
-      "id": "aipick-f8b3e31d5d",
-      "name": "杭州线下｜一人公司如何用 AI 搭建稳定的自动获客系统（亲橙里实战场）",
-      "org": "乔川",
-      "category": "会议",
-      "city": "中国",
-      "online": false,
-      "venue": "",
-      "start": "2026-12-02",
-      "end": "2026-12-02",
-      "reg_deadline": "2026-12-02",
-      "fee": "",
-      "prize": 0,
-      "prize_text": "",
-      "url": "https://events.waytoagi.com/events/%E6%9D%AD%E5%B7%9E%E7%BA%BF%E4%B8%8B%EF%BD%9C%E4%B8%80%E4%BA%BA%E5%85%AC%E5%8F%B8%E5%A6%82%E4%BD%95%E7%94%A8%20AI%20%E6%90%AD%E5%BB%BA%E7%A8%B3%E5%AE%9A%E7%9A%84%E8%87%AA%E5%8A%A8%E8%8E%B7%E5%AE%A2%E7%B3%BB%E7%BB%9F%EF%BC%88%E4%BA%B2%E6%A9%99%E9%87%8C%E5%AE%9E%E6%88%98%E5%9C%BA%EF%BC%89-e_c95fd6a57e",
       "source": "ai-pick"
     },
     {
